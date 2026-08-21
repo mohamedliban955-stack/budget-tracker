@@ -1,0 +1,37 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+}
+
+
+.expenses-section {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+
+#add-expense {
+    background-color: #e8f5e9;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+
+input {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0 15px;
+}
