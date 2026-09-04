@@ -1,79 +1,82 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Personal Budget & Expense Tracker</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <img
-            src="https://cdn-icons-png.flaticon.com/512/3135/3135706.png"
-            alt="Budget tracker logo"
-            width="70"
-        >
-
+    <!-- Page Heading -->
+    <header class="header-card">
         <h1>Personal Budget & Expense Tracker</h1>
-
-        <p>Track your expenses and manage your money wisely.</p>
+        <p>Manage your budget and keep track of your daily expenses.</p>
     </header>
 
-    <main>
+    <!-- Add Expense Form -->
+    <section class="card">
+        <h2>Add Expense</h2>
 
-        <!-- Add Expense Section -->
-        <section class="add-expense-section">
-            <h2>Add an Expense</h2>
-
-            <form>
-                <label for="expense-name">Expense Name:</label>
+        <form>
+            <div class="form-group">
+                <label for="expense-name">Expense Name</label>
                 <input
                     type="text"
                     id="expense-name"
                     name="expense-name"
-                    placeholder="Enter expense name"
+                    placeholder="e.g. Groceries"
                 >
+            </div>
 
-                <label for="expense-amount">Amount:</label>
+            <div class="form-group">
+                <label for="amount">Amount</label>
                 <input
                     type="number"
-                    id="expense-amount"
-                    name="expense-amount"
-                    placeholder="Enter amount"
+                    id="amount"
+                    name="amount"
+                    placeholder="e.g. 500"
                 >
+            </div>
 
-                <label for="expense-category">Category:</label>
-                <select id="expense-category" name="expense-category">
+            <div class="form-group">
+                <label for="category">Category</label>
+                <select id="category" name="category">
                     <option value="">Select a category</option>
                     <option value="food">Food</option>
                     <option value="transport">Transport</option>
-                    <option value="rent">Rent</option>
+                    <option value="shopping">Shopping</option>
+                    <option value="bills">Bills</option>
                     <option value="entertainment">Entertainment</option>
-                    <option value="other">Other</option>
                 </select>
+            </div>
 
-                <label for="expense-date">Date:</label>
-                <input
-                    type="date"
-                    id="expense-date"
-                    name="expense-date"
-                >
+            <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" name="date">
+            </div>
 
-                <button type="button">Add Expense</button>
-            </form>
-        </section>
+            <button type="submit">Add Expense</button>
+        </form>
+    </section>
 
-        <!-- Expenses Section -->
-        <section class="expenses-section">
-            <h2>Expenses</h2>
+    <!-- Expense Table -->
+    <section class="card">
+        <h2>Expense Table</h2>
 
+        <div class="table-container">
             <table>
                 <thead>
                     <tr>
-                        <th>Name</th>
+                        <th>Expense</th>
                         <th>Amount</th>
                         <th>Category</th>
                         <th>Date</th>
@@ -83,78 +86,35 @@
                 <tbody>
                     <tr>
                         <td>Lunch</td>
-                        <td>$10.00</td>
+                        <td>KSh 300</td>
                         <td>Food</td>
-                        <td>2026-08-17</td>
+                        <td>04/09/2026</td>
                     </tr>
 
                     <tr>
                         <td>Bus Fare</td>
-                        <td>$5.00</td>
+                        <td>KSh 200</td>
                         <td>Transport</td>
-                        <td>2026-08-18</td>
-                    </tr>
-
-                    <tr>
-                        <td>Movie</td>
-                        <td>$15.00</td>
-                        <td>Entertainment</td>
-                        <td>2026-08-19</td>
+                        <td>04/09/2026</td>
                     </tr>
 
                     <tr>
                         <td>Groceries</td>
-                        <td>$30.00</td>
+                        <td>KSh 1,500</td>
                         <td>Food</td>
-                        <td>2026-08-20</td>
+                        <td>03/09/2026</td>
                     </tr>
 
                     <tr>
-                        <td>Internet Bill</td>
-                        <td>$25.00</td>
-                        <td>Other</td>
-                        <td>2026-08-21</td>
+                        <td>Internet</td>
+                        <td>KSh 1,000</td>
+                        <td>Bills</td>
+                        <td>02/09/2026</td>
                     </tr>
                 </tbody>
             </table>
-        </section>
-
-        <!-- How to Use Section -->
-        <section class="instructions-section">
-            <details>
-                <summary>How to use this tracker</summary>
-
-                <p>
-                    Enter the name of an expense, its amount, category, and date
-                    using the form above. Click the Add Expense button when you
-                    are ready to add it. The button will become functional when
-                    JavaScript is introduced in a later week.
-                </p>
-            </details>
-        </section>
-
-        <!-- Multimedia Section -->
-        <section class="multimedia-section">
-            <h2>Budgeting Tips</h2>
-
-            <p>Watch this video to learn more about managing your money:</p>
-
-            <iframe
-                width="560"
-                height="315"
-                src="https://www.youtube.com/embed/3WZ2rQY8wVg"
-                title="Budgeting tips video"
-                frameborder="0"
-                allowfullscreen>
-            </iframe>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Personal Budget & Expense Tracker</p>
-    </footer>
+        </div>
+    </section>
 
 </body>
 </html>
-

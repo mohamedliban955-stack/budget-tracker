@@ -1,147 +1,209 @@
+/* ==============================
+   GENERAL PAGE STYLING
+   ============================== */
 
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f6f8;
+* {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    color: #333;
 }
 
-header {
-    background-color: #2c3e50;
-    color: white;
-    text-align: center;
-    padding: 25px;
+body {
+    background-color: #f4f7f6;
+    color: #263238;
+    font-family: "Roboto", sans-serif;
+    line-height: 1.6;
+    padding: 30px;
 }
 
-header img {
-    display: block;
-    margin: 0 auto 10px;
-}
+/* ==============================
+   PAGE HEADING CARD
+   ============================== */
 
-main {
-    width: 90%;
+.header-card {
     max-width: 1000px;
-    margin: 30px auto;
+    margin: 0 auto 25px;
+    padding: 35px;
+    background-color: #ffffff;
+    border: 1px solid #dce5e2;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
+.header-card h1 {
+    margin-bottom: 10px;
+    color: #176b5b;
+    font-family: "Poppins", sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+}
 
-.add-expense-section,
-.expenses-section,
-.instructions-section,
-.multimedia-section {
-    background-color: white;
-    padding: 25px;
+.header-card p {
+    color: #607d78;
+    font-size: 16px;
+}
+
+/* ==============================
+   CARD SECTIONS
+   ============================== */
+
+.card {
+    max-width: 1000px;
+    margin: 0 auto 25px;
+    padding: 30px;
+    background-color: #ffffff;
+    border: 1px solid #dce5e2;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
     margin-bottom: 25px;
-    border-radius: 8px;
+    padding-bottom: 10px;
+    color: #176b5b;
+    border-bottom: 2px solid #d9ebe6;
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
 }
 
-h2 {
-    color: #2c3e50;
-}
-
+/* ==============================
+   FORM STYLING
+   ============================== */
 
 form {
+    display: grid;
+    gap: 20px;
+}
+
+.form-group {
     display: flex;
     flex-direction: column;
-    gap: 10px;
 }
 
-form input,
-form select {
-    padding: 10px;
-    border: 1px solid #bbb;
-    border-radius: 4px;
+.form-group label {
+    margin-bottom: 7px;
+    color: #37474f;
+    font-weight: 500;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    background-color: #fafcfc;
+    border: 1px solid #b8c9c5;
+    border-radius: 8px;
+    color: #263238;
+    font-family: "Roboto", sans-serif;
     font-size: 15px;
-}
-
-
-.add-expense-section > form {
-    margin-top: 15px;
+    outline: none;
 }
 
 input:focus,
 select:focus {
-    outline: 2px solid #3498db;
-    border-color: #3498db;
+    border-color: #176b5b;
+    box-shadow: 0 0 0 3px rgba(23, 107, 91, 0.12);
 }
 
-
-input:not([type="date"]) {
-    background-color: #fafafa;
-}
-
+/* ==============================
+   BUTTON
+   ============================== */
 
 button {
     width: fit-content;
-    padding: 10px 18px;
-    background-color: #2c3e50;
-    color: white;
-    border: none;
-    border-radius: 4px;
+    padding: 12px 25px;
+    background-color: #176b5b;
+    border: 2px solid #176b5b;
+    border-radius: 8px;
+    color: #ffffff;
     cursor: pointer;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
 }
 
 button:hover {
-    background-color: #34495e;
+    background-color: #0f5145;
+    border-color: #0f5145;
 }
 
-/* Table styling */
+/* ==============================
+   EXPENSE TABLE
+   ============================== */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
 table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 15px;
+    border: 1px solid #d5e0dd;
+    border-radius: 8px;
+    overflow: hidden;
 }
 
-/* Descendant selector */
-.expenses-section td {
-    padding: 12px;
-    border: 1px solid #ddd;
+thead {
+    background-color: #176b5b;
+    color: #ffffff;
 }
 
-/* Table headers */
-.expenses-section th {
-    padding: 12px;
-    border: 1px solid #ddd;
-    background-color: #3498db;
-    color: white;
+th {
+    padding: 15px;
+    border: 1px solid #145b4e;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: left;
+}
+
+td {
+    padding: 14px 15px;
+    border: 1px solid #dce5e2;
+    font-size: 14px;
 }
 
 /* Alternating row colors */
-tr:nth-child(even) {
-    background-color: #f2f2f2;
+tbody tr:nth-child(even) {
+    background-color: #eef6f3;
 }
 
-/* First row selector */
-tr:first-child {
-    font-weight: bold;
+tbody tr:nth-child(odd) {
+    background-color: #ffffff;
 }
 
-/* Table row hover */
+/* Hover effect */
 tbody tr:hover {
-    background-color: #e8f4ff;
+    background-color: #dceee9;
 }
 
-/* Details section */
-details {
-    padding: 10px;
-}
+/* ==============================
+   RESPONSIVE DESIGN
+   ============================== */
 
-summary {
-    font-weight: bold;
-    cursor: pointer;
-}
+@media (max-width: 600px) {
 
-/* Multimedia */
-.multimedia-section iframe {
-    max-width: 100%;
-}
+    body {
+        padding: 15px;
+    }
 
-/* Footer */
-footer {
-    background-color: #2c3e50;
-    color: white;
-    text-align: center;
-    padding: 15px;
-}
+    .header-card,
+    .card {
+        padding: 20px;
+    }
 
+    .header-card h1 {
+        font-size: 25px;
+    }
+
+    .card h2 {
+        font-size: 21px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
